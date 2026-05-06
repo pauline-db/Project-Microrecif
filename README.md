@@ -1,6 +1,8 @@
 # Microrécif
 **Authors:** Pauline De Baets & Lina Ben Sayah
 
+**Date:** April 2024
+
 Microrécif is a C++ simulation project developed for the EPFL *Projet Orienté Programmation * course.  
 The project models a small reef ecosystem composed of algae, corals, and scavengers, with a graphical interface allowing the user to load, display, and step through the evolution of the simulation.
 
